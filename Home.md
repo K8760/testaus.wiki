@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](http://media.lily.fi/sites/lily/files/user/6007/2014/05/cava.jpg)
+![](http://i37.tinypic.com/334s1fa.jpg)
 
 
 ### Tiedot
