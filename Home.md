@@ -14,4 +14,4 @@ Tämä on harjoitustyön etusivu
 
 * K8760
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn](https://github.com/K8760/testaus/wiki)
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
