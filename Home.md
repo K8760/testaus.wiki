@@ -12,6 +12,6 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Nimimerkki
-* Versionumero X.Y.Z
+* K8760
+* Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
