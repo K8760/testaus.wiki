@@ -7,9 +7,6 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](http://i37.tinypic.com/334s1fa.jpg)
-
-
 ### Tiedot
 
 * K8760
