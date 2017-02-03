@@ -6,4 +6,4 @@ Opiskelee ahkerasti ja paljon, ja teki opiskelusuunitelman 3 vuoden aikana. Halu
 
 ###Asiakaspolku
 
-![](https://i.imgur.com/458vHE4.png)
+![](https://i.imgur.com/M2C1Asx.png)
