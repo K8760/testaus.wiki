@@ -14,3 +14,7 @@ Matias Kettunen on opiskelija. Hän aloitti opiskella -> Sai lopputyöaiheen -> 
 - ohjajaat
 - vastaajat
 - asiakkaat
+
+### Mockup-toteukset
+
+![](https://www.fluidui.com/editor/live/preview/p_hlzGI9hk48Cmi5RN5Hv4vFPgNa0ULdzc.1487316716229)
