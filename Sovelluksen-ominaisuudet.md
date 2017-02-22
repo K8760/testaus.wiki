@@ -12,5 +12,8 @@ Käyttäjänä haluan, että sovellus toimii ilman virheita, koska opinäytetyö
 
 ![](https://github.com/K8760/testaus/blob/master/image.png?raw=true)
 
+###Ominaisuuteen liittyvät toiminnalliset vaatimukset
+###Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+
 ##Ominaisuus "Työn takastaminen ohjaajille"
 ##Ominaisuus "Työn katsominen yrittäjille"
