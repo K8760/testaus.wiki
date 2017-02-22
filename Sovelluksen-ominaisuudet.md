@@ -1,12 +1,12 @@
-###Sovelluksen ominaisuudet
+#Sovelluksen ominaisuudet
 
 ##Ominaisuus "Toiminta opiskelijoille"
 
-#Kuvaus
+###Kuvaus
 
 Sivu, jossa opiskelija voi toimia opinäytetyön kanssa: ladata sen, mukata ja poistaa.
 
-#Mahdolliset käyttäjätarinat (User Stories)
+###Mahdolliset käyttäjätarinat (User Stories)
 
 Käyttäjänä haluan, että sovellus toimii ilman virheita, koska opinäytetyö on tärkeä ja en halua hävitä tiedot
 
