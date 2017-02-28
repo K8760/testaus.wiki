@@ -2,9 +2,9 @@
 
 ## Käyttäjäroolit Kuvataan käyttötapauksen käyttäjäroolit Roolin oikeudet
 
-Ohjaaja: Luku- ja kirjoitusoikeudet
-Yrittäjä: Luku- ja kirjoitusoikeudet
-Opiskelija: Lukuoikeudet
+- Ohjaaja: Luku- ja kirjoitusoikeudet
+- Yrittäjä: Luku- ja kirjoitusoikeudet
+- Opiskelija: Lukuoikeudet
 
 ## Esitiedot/ehdot
 
