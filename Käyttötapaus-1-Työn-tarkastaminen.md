@@ -27,4 +27,12 @@ Järjestelmä ilmoittaa käyttäjälle, että tunnuksissa on eroja. Järjestelm�
 
 ## Lopputulos
 
-Muutokset lähetty tietokannaan.
+Muutokset lähetty tietokannaan ja opiskelija voi nähdä niitä.
+
+## Käyttötiheys Kuvataan, kuinka usein käyttötapausta suoritetaan..
+
+Järjestelmää käyttää joka vuosi monta opiskelijaa, ohjaajaa ja yrittäjää.
+
+## Lähde
+
+Tämä wiki-dokumentin runko pohjautuu Julkisenhallinnon suosituksiin
