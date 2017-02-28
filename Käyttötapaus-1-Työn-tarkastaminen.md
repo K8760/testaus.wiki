@@ -17,7 +17,7 @@ Opiskelija: Lukuoikeudet
 - Käyttäjä kirjoittaa tunnuksen ja salasanan
 - Järjestelmä tarkistaa niitä
 - Järjestelmä hakee oikein sivun käyttäjälle
-- Opiskelija vain katsoo tiedot/ Ohjaaja ja yrittäjä katsovat ja kirjoitavat kommentit
+- Ohjaaja tarkistaa ja kirjoitaa kommentit, yrittäjä vain komentoida työn
 - Käyttäjä hyväksyy muotokset
 - Järjestelmä talentaa muutokset
 
