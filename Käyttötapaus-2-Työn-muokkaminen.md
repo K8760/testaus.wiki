@@ -28,7 +28,7 @@ Järjestelmä ilmoittaa käyttäjälle, että tunnuksissa on eroja. Järjestelm�
 
 ## Lopputulos
 
-Muutokset lähetty tietokannaan ja ohjaaja ja yrittäjä voivat nähdä työn.
+Muutokset lähetty tietokannaan ja vahvistusviesti lähetty sähköpostille. Ohjaaja ja yrittäjä voivat nähdä työn.
 
 ## Käyttötiheys Kuvataan, kuinka usein käyttötapausta suoritetaan..
 
