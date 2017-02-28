@@ -35,4 +35,4 @@ Järjestelmää käyttää joka vuosi monta opiskelijaa, ohjaajaa ja yrittäjä�
 
 ## Lähde
 
-Tämä wiki-dokumentin runko pohjautuu ![Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
+Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
