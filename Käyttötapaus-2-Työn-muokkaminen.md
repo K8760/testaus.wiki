@@ -10,14 +10,15 @@
 
 - Järjestelmä kysyä tunnuksen ja salasanan käyttäjältä ja antaa sivun: oma opiskelijoille, oma ohjaajille ja oma yrittäjille. Opiskelija voi ladata, muokata ja poistaa työn, ohjaaja ja yrittäjä voivat kirjoittaa kommentteja.
 
-- Käyttäjä kirjaitua sisään JAMK:in tunnuksella ja järjestelmä näyttää sivun, jossa käyttäjä voi toimia. Ohjaaja ja yrittäjä voivat valita opiskelijan työn ja järjestelmä näyttää valistetu työn. Kun käyttäjä painaa nappia ja järjestelmä talentaa tiedot.
+- Käyttäjä kirjaitua sisään JAMK:in tunnuksella ja järjestelmä näyttää sivun, jossa käyttäjä voi toimia. Opiskelija voi valita mitä tehdä: ladata, muokata tai poistaa työn, ja järjestelmä antaa sopivan sivun. Kun käyttäjä painaa nappia, järjestelmä talentaa tiedot.
 
 ## Käyttötapauksen kuvaus
 
 - Käyttäjä kirjoittaa tunnuksen ja salasanan
 - Järjestelmä tarkistaa niitä
 - Järjestelmä hakee oikein sivun käyttäjälle
-- Ohjaaja tarkistaa ja kirjoitaa kommentit, yrittäjä vain komentoida työn
+- Käyttäjä valita mitä tehdä:ladata, muokata tai poistaa työn
+- Järjestelmä antaa sopivan sivun
 - Käyttäjä hyväksyy muotokset
 - Järjestelmä talentaa muutokset
 
@@ -27,7 +28,7 @@ Järjestelmä ilmoittaa käyttäjälle, että tunnuksissa on eroja. Järjestelm�
 
 ## Lopputulos
 
-Muutokset lähetty tietokannaan ja opiskelija voi nähdä niitä.
+Muutokset lähetty tietokannaan ja ohjaaja ja yrittäjä voivat nähdä työn.
 
 ## Käyttötiheys Kuvataan, kuinka usein käyttötapausta suoritetaan..
 
