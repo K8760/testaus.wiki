@@ -27,7 +27,7 @@ Järjestelmä ilmoittaa käyttäjälle, että tunnuksissa on eroja. Järjestelm�
 
 ## Lopputulos
 
-Muutokset lähetty tietokannaan ja opiskelija voi nähdä niitä.
+Muutokset lähetty tietokannaan ja viesti lähetty opiskelijalle.
 
 ## Käyttötiheys Kuvataan, kuinka usein käyttötapausta suoritetaan..
 
