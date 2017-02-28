@@ -8,7 +8,7 @@
 
 ## Esitiedot/ehdot
 
-- Järjestelmä kysyä tunnuksen ja salasanan käyttäjältä ja antaa sivun: oma opiskelijoille, oma ohjaajille ja oma yrittäjille. Opiskelija voi vain katsoa arvion, ohjaaja voi arvioida ja kirjoittaa kommentin ja yrittäjä voi kirjoittaa kommentin.
+- Järjestelmä kysyä tunnuksen ja salasanan käyttäjältä ja antaa sivun: oma opiskelijoille, oma ohjaajille ja oma yrittäjille. Opiskelija voi ladata, muokata ja poistaa työn, ohjaaja ja yrittäjä voivat kirjoittaa kommentteja.
 
 - Käyttäjä kirjaitua sisään JAMK:in tunnuksella ja järjestelmä näyttää sivun, jossa käyttäjä voi toimia. Ohjaaja ja yrittäjä voivat valita opiskelijan työn ja järjestelmä näyttää valistetu työn. Kun käyttäjä painaa nappia ja järjestelmä talentaa tiedot.
 
