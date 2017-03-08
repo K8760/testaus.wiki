@@ -20,7 +20,7 @@ Käyttäjänä haluan, että sovellus toimii ilman virheita, koska opinäytetyö
 - Kirjäidu sisään ei pitää kestää enemmän kuin 2 sec
 - Opinäytetyön muokkamisen vahvistusviesti pitää tulla sähköpostille, sekä viesti ohjaajan tai yrittäjän kommenteista
 
-##Ominaisuus "Työn takastaminen ohjaajille"
+##Ominaisuus "Työn tarkastaminen ohjaajille"
 
 ###Kuvaus
 
