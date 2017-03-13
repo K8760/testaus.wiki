@@ -1,4 +1,16 @@
-## Toiminalliset vaatimukset 10
+## Toiminalliset vaatimukset
+
+- Jokaiselle käyttäjälle pitää olla oma lomakke
+- Toimiva työn ladaminen
+- Toimiva työn muokkaminen
+- Toimiva työn poistaminen
+- Opiskelijan pitää osata nähdä arviot ja kommentit
+- Toimiva työn katsominen ohaajalle ja tilaajalle
+- Toimiva työn arvioidaminen ohjaajalle
+- Toimiva työn kommentoidaminen ohaajalle ja tilaajalle
+- Toimiva työn valitaminen ohaajalle ja tilaajalle
+- Toimiva kirjaiduminen ulos kaikille
+
 
 ## Ei toiminalliset vaatimukset 5
 
