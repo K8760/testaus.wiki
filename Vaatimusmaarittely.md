@@ -4,7 +4,7 @@
 * [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
+* [Yleinen käyttötapaus](https://github.com/K8760/testaus/wiki/K%C3%A4ytt%C3%B6tapaukset)
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
