@@ -50,7 +50,7 @@ Matias Kettunen on opiskelija. Hän aloitti opiskella -> Sai lopputyöaiheen -> 
 
 ## Käyttötapaukset
 
-### Käyttötapaus 1 Työn tarkastaminen
+### Käyttötapaus 1 Työn tarkistaminen
 
 #### Käyttäjäroolit Kuvataan käyttötapauksen käyttäjäroolit Roolin oikeudet
 
@@ -101,7 +101,7 @@ Muutokset lähetty tietokannaan ja viesti lähetty opiskelijalle.
 - Käyttäjä valita mitä tehdä:ladata, muokata tai poistaa työn
 - Järjestelmä antaa sopivan sivun
 - Käyttäjä hyväksyy muotokset
-- Järjestelmä talentaa muutokset
+- Järjestelmä talentaa muutokset ja lähettää vahvistusviesti
 
 #### Poikeus
 
