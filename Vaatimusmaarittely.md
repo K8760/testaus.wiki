@@ -18,12 +18,12 @@
 
 Matias Kettunen on opiskelija. Hän aloitti opiskella -> Sai lopputyöaiheen -> Teki työn -> Työ oli tarkistettu vertaisella ja ohjaajilla -> työ on hyväksytty tai ei
 
-- [](https://github.com/K8760/testaus/wiki/Profili-hyv%C3%A4-tilaaja)
-- [](https://github.com/K8760/testaus/wiki/Profili-hyv%C3%A4-vastaja)
-- [](https://github.com/K8760/testaus/wiki/Profili-hyv%C3%A4-vertainen)
-- [](https://github.com/K8760/testaus/wiki/Profili-vaikea-ohjaja)
-- [](https://github.com/K8760/testaus/wiki/Profili-vaikea-tilaaja)
-- [](https://github.com/K8760/testaus/wiki/Profili-v%C3%A4synyt-vastaja)
+- [Profili 1](https://github.com/K8760/testaus/wiki/Profili-hyv%C3%A4-tilaaja)
+- [Profili 2](https://github.com/K8760/testaus/wiki/Profili-hyv%C3%A4-vastaja)
+- [Profili 3](https://github.com/K8760/testaus/wiki/Profili-hyv%C3%A4-vertainen)
+- [Profili 4](https://github.com/K8760/testaus/wiki/Profili-vaikea-ohjaja)
+- [Profili 5](https://github.com/K8760/testaus/wiki/Profili-vaikea-tilaaja)
+- [Profili 6](https://github.com/K8760/testaus/wiki/Profili-v%C3%A4synyt-vastaja)
 
 ## Sidosryhmät
 
