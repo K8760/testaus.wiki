@@ -14,6 +14,14 @@
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
+## Johdatus
+
+Tehtävä on suunnittella sovelluksen, jossa on mahdollista käsitellä opinäytetöitä.
+
+## Palvelukuvaus
+
+Palvelussa on toiminta kolmelle sidosryhmälle: opiskelijalle, ohjaajalle ja tilaajalle. Opiskelija voi ladata, muokata ja poistaa työn, sekä nähdä arvion ja kommentit ohjaajasta ja tilaajasta. Ohjaaja voi tarkistaa ja arvioida työn. Tilaaja voi katsoa töitä ja komentoida niitä
+
 ## Asiakastarina
 
 Matias Kettunen on opiskelija. Hän aloitti opiskella -> Sai lopputyöaiheen -> Teki työn -> Työ oli tarkistettu vertaisella ja ohjaajilla -> työ on hyväksytty tai ei
