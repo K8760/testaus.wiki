@@ -2,9 +2,12 @@
 
 ## Ei toiminalliset vaatimukset 5
 
-## Ei toiminalliset turvavaatimukset 2
+## Ei toiminalliset turvavaatimukset 
 
 - jos ihminen kirjoittaa väärä salasana kolme kertaa - hän ei pääse sisään ilman uutta salasanaa, jota voi saada vain JAMK:issa
 - sähkpistille tulee vahvistusviesti, jos ohjaaja arvioida työn
 
-## Ei toiminalliset suorituskykyvaatimukset 2
+## Ei toiminalliset suorituskykyvaatimukset
+
+- Kirjaituminen sisään pitää olla ei pidempi, kuin 2 sekuntia
+- Järjestelmän pitää osata käsittellä määritetty käyttäjin määrän
