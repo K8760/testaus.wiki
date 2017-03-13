@@ -38,7 +38,7 @@ Matias Kettunen on opiskelija. Hän aloitti opiskella -> Sai lopputyöaiheen -> 
 
 ## Asiakaspolku
 
-![](https://i.imgur.com/M2C1Asx.png)
+![](https://github.com/K8760/testaus/blob/master/Asiakaspolku.png?raw=true)
 
 ## Käyttötapaukset
 
