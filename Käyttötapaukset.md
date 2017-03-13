@@ -1,4 +1,4 @@
-# Käyttötapaus 1 Työn tarkastaminen
+# Käyttötapaus 1 Työn tarkistaminen
 
 ## Käyttäjäroolit Kuvataan käyttötapauksen käyttäjäroolit Roolin oikeudet
 
@@ -55,7 +55,7 @@ Järjestelmää käyttää joka vuosi monta opiskelijaa, ohjaajaa ja yrittäjä�
 - Käyttäjä valita mitä tehdä:ladata, muokata tai poistaa työn
 - Järjestelmä antaa sopivan sivun
 - Käyttäjä hyväksyy muotokset
-- Järjestelmä talentaa muutokset
+- Järjestelmä talentaa muutokset ja lähettää vahvistusviesti
 
 ## Poikeus
 
