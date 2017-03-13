@@ -117,6 +117,6 @@ Muutokset lähetty tietokannaan ja vahvistusviesti lähetty sähköpostille. Ohj
 - työn takastaminen ohjaajille
 - työn katsominen yrittäjille
 
-## Mockup-toteukset
+## Palvelu MockUp-prototyyppi
 
-https://www.fluidui.com/editor/live/preview/p_hlzGI9hk48Cmi5RN5Hv4vFPgNa0ULdzc.1487316716229
+[Mockup](https://www.fluidui.com/editor/live/preview/p_hlzGI9hk48Cmi5RN5Hv4vFPgNa0ULdzc.1487316716229)
