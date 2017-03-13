@@ -70,7 +70,7 @@ Matias Kettunen on opiskelija. Hän aloitti opiskella -> Sai lopputyöaiheen -> 
 - Järjestelmä hakee oikein sivun käyttäjälle
 - Ohjaaja tarkistaa ja kirjoitaa kommentit, yrittäjä vain komentoida työn
 - Käyttäjä hyväksyy muotokset
-- Järjestelmä talentaa muutokset
+- Järjestelmä talentaa muutokset ja lähettää viestin opiskelijalle, että on arvio tai kommentti on työssä
 
 #### Poikeus
 
