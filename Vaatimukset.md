@@ -12,7 +12,13 @@
 - Toimiva kirjaiduminen ulos kaikille
 
 
-## Ei toiminalliset vaatimukset 5
+## Ei toiminalliset vaatimukset
+
+- Vahvistus viesti työn muokkamisesta opiskelijalle
+- Vahvistus viesti työn arviointista ohjaajalle
+- Viesti opiskelijalle, kun hän sai uusi arvio tai kommentti
+- Mahdollisuus katsoa monia töitä ohjaajalle ja tilaajalle
+- On mahdollista nähdä milloin on tehty muutokset
 
 ## Ei toiminalliset turvavaatimukset 
 
