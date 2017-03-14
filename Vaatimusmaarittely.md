@@ -48,6 +48,10 @@ Matias Kettunen on opiskelija. Hän aloitti opiskella -> Sai lopputyöaiheen -> 
 
 ![](https://github.com/K8760/testaus/blob/master/Asiakaspolku.png?raw=true)
 
+## Touchpoint
+
+![](https://github.com/K8760/testaus/blob/master/touchpoint.png?raw=true)
+
 ## Käyttötapaukset
 
 ### Käyttötapaus 1 Työn tarkistaminen
