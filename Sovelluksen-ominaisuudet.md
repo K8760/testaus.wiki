@@ -15,7 +15,7 @@ Käyttäjänä haluan, että sovellus toimii ilman virheita, koska opinäytetyö
 - Oikea lomakke kirjaitumisen jälkeen
 - Mahdollisuus ladata, muokata ja poistaa työn
 
-###Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 - Kirjäidu sisään ei pitää kestää enemmän kuin 2 sec
 - Opinäytetyön muokkamisen vahvistusviesti pitää tulla sähköpostille, sekä viesti ohjaajan tai yrittäjän kommenteista
