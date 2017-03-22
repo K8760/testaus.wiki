@@ -13,21 +13,19 @@
 
 ### Testin kuvaus
 
-esim 1: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Tarkistaminen, että kirjaiduminen sisään ei ole enemmän, kuin kaksi sekuntia.
 
-esim 2: Testataan kosteushälytyksen toiminta
 
 ### Testin tavoite
 
-esim 1: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Otaan 10 ihmista, että he kirjaituvat sisään ja katsoan miten pitkäksi se menee erissa verkoissa.
 
-esim2: Tarkistetaan, että järjestelmään voidaa asettaa hälytysraja kosteudelle ja että ko hälytysrajan ylittyessä hälytys lähetetään ennalta määriteltyyn numeroon.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * [Ei toiminallinen suorituskykyvaatimus](https://github.com/K8760/testaus/wiki/Vaatimukset) Kirjaituminen sisään pitää olla ei pidempi, kuin 2 sekuntia   
+  * [Käyttötapaukset](https://github.com/K8760/testaus/wiki/K%C3%A4ytt%C3%B6tapaukset)
+  * [Ominaisuudet](https://github.com/K8760/testaus/wiki/Sovelluksen-ominaisuudet)
 
 ### Alkutilanne (Pre-state): 
 
