@@ -13,25 +13,23 @@
 
 ### Testin kuvaus
 
-Tarkistaminen, että kirjaiduminen sisään ei ole enemmän, kuin kaksi sekuntia.
+Tarkistaminen, että kirjautuminen sisään ei ole enemmän, kuin kaksi sekuntia.
 
 
 ### Testin tavoite
 
-Otaan 10 ihmista, että he kirjaituvat sisään ja katsoan miten pitkäksi se menee erissa verkoissa.
+ Tavoite on, että yli 70% ihmistä pääsee sisään ale 2 sekuntia.
 
 
 ### Linkit
 
-  * [Ei toiminallinen suorituskykyvaatimus](https://github.com/K8760/testaus/wiki/Vaatimukset) Kirjaituminen sisään pitää olla ei pidempi, kuin 2 sekuntia   
+  * [Vaatimus: ](https://github.com/K8760/testaus/wiki/Vaatimukset) Kirjaituminen sisään pitää olla ei pidempi, kuin 2 sekuntia   
   * [Käyttötapaukset](https://github.com/K8760/testaus/wiki/K%C3%A4ytt%C3%B6tapaukset)
   * [Ominaisuudet](https://github.com/K8760/testaus/wiki/Sovelluksen-ominaisuudet)
 
 ### Alkutilanne (Pre-state): 
 
-esim 1: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
-
-esim 2: Palvelu saavutettavissa, puhelinumero asetettu kosteushälytykseen
+Otaan 10 ihmista, ketkä ovat eri verkoissa ja eri laiteilla.
 
 ### Testiaskeleet (Test Steps)
 
@@ -40,43 +38,21 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-| 1. Aseta palvelun kuormitus | Kuormitus muuttuu asetetuksi |
+| 1. Kirjaudu sisään | Kirjautuminen |
 | 2. Mittaa kirjaantumiseen kuluva aika | |
 | 3. Kirjaudu ulos palvelusta | Palvelusta uloskirjautuminen onnistuu |
 
-esim 2:
-
-| Testiaskel | Odotettu tulos |
-| ---------- | -------------- |
-| 1. Aseta kosteuden hälytysraja 50%:iin | Hälytysraja muuttuu näytöllä |
-| 2. Nosta kosteus yli 50%:in | Järjestelmä lähettää hälytyksen käyttäjälle |
-| 3. Laske kosteus alle 50%:in | Järjesteläm lähettää hälytyksen peruutuksen |
-
-
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* ei mitää
 
 ### Testin lopputilanne (End-State)
 
-esim 1:
- - Jokainen kirjaantuminen onnistui
-
-esim 2:
- - Järjestelmässä ei ole päällä kosteushälytystä
+ - 9 ihmistä 10stä kirjautuivat sisään ale 2 sekuntia
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-esim 1:
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
+PASS Kirjaantumiseen kului aikaa =< 2 sekuntia
 
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
-
-esim 2:
-
-PASS: hälytysrajan pystyi asettamaan ja hälytys lähetettiin määriteltyyn numeroon rajan ylittyessä
-
-FAIL: hälytystä ei lähetetty
+FAIL Kirjaantumiseen kului aikaa  > 2 sekuntia
