@@ -6,7 +6,7 @@
 
 ### Päivityshistoria
 
-* versio 1.1 - 21.03.2017 - Tarhytti - testitapaus on muokatu ja valmis
+* versio 1.1 - 21.03.2017 - Joku - testitapaus on muokatu ja valmis
 * versio 1.0 - 20.03.2017 - Joku - testitapaus hyväksytty
 * versio 0.1 - 19.03.2017 - Katia - testitapaus luotu
 
