@@ -23,7 +23,7 @@ Tarkistaminen, että opiskelioille tulee viesti arviointista tai kommenteista.
 ### Linkit
 
   * [Vaatimus: ](https://github.com/K8760/testaus/wiki/Vaatimukset)  Viesti opiskelijalle, kun hän sai uusi arvio tai kommentti 
-  * [Käyttötapaukset](https://github.com/K8760/testaus/wiki/K%C3%A4ytt%C3%B6tapaukset)
+  * [Käyttötapaukset: ](https://github.com/K8760/testaus/wiki/K%C3%A4ytt%C3%B6tapaukset) opiskelioille
   * [Ominaisuudet](https://github.com/K8760/testaus/wiki/Sovelluksen-ominaisuudet)
 
 ### Alkutilanne (Pre-state): 
