@@ -1,19 +1,3 @@
-## Sisällysluettelo
-
-* [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus](https://github.com/K8760/testaus/wiki/K%C3%A4ytt%C3%B6tapaukset)
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp](https://www.fluidui.com/editor/live/preview/p_hlzGI9hk48Cmi5RN5Hv4vFPgNa0ULdzc.1487316716229)
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
-
 ## Johdatus
 
 Tehtävä on suunnittella sovelluksen, jossa on mahdollista käsitellä opinäytetöitä.
