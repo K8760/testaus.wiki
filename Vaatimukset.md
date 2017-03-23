@@ -23,7 +23,7 @@
 ## Ei toiminalliset turvavaatimukset 
 
 - jos ihminen kirjoittaa väärä salasana kolme kertaa - hän ei pääse sisään ilman uutta salasanaa, jota voi saada vain JAMK:issa
-- sähkpistille tulee vahvistusviesti, jos ohjaaja arvioida työn
+- sähköpoistille tulee vahvistusviesti, jos ohjaaja arvioida työn
 
 ## Ei toiminalliset suorituskykyvaatimukset
 
