@@ -23,7 +23,7 @@ Tarkistaminen, että kirjautuminen sisään ei ole enemmän, kuin kaksi sekuntia
 ### Linkit
 
   * [Vaatimus: ](https://github.com/K8760/testaus/wiki/Vaatimukset) Kirjaituminen sisään pitää olla ei pidempi, kuin 2 sekuntia   
-  * [Käyttötapaukset](https://github.com/K8760/testaus/wiki/K%C3%A4ytt%C3%B6tapaukset)
+  * [Käyttötapaukset :](https://github.com/K8760/testaus/wiki/K%C3%A4ytt%C3%B6tapaukset) kaikille sidosryhmille
   * [Ominaisuudet](https://github.com/K8760/testaus/wiki/Sovelluksen-ominaisuudet)
 
 ### Alkutilanne (Pre-state): 
@@ -31,9 +31,6 @@ Tarkistaminen, että kirjautuminen sisään ei ole enemmän, kuin kaksi sekuntia
 Otaan 10 ihmista, ketkä ovat eri verkoissa ja eri laiteilla.
 
 ### Testiaskeleet (Test Steps)
-
-esim 1:
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
