@@ -158,3 +158,11 @@ Muutokset lähetty tietokannaan ja vahvistusviesti lähetty sähköpostille. Ohj
 ## Palvelu MockUp-prototyyppi
 
 [Mockup](https://www.fluidui.com/editor/live/preview/p_hlzGI9hk48Cmi5RN5Hv4vFPgNa0ULdzc.1487316716229)
+
+## Testitapaukset
+
+- [TT1](https://github.com/K8760/testaus/wiki/Testitapaus-1)
+- [TT2](https://github.com/K8760/testaus/wiki/Testitapaus-2)
+- [TT3](https://github.com/K8760/testaus/wiki/Testitapaus-3)
+- [TT4](https://github.com/K8760/testaus/wiki/Testitapaus-4)
+- [TT5](https://github.com/K8760/testaus/wiki/Testitapaus-5)
