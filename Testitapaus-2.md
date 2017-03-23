@@ -6,18 +6,18 @@
 
 ### Päivityshistoria
 
-* versio 1.1 - 21.03.2017 - Tarhytti - testitapaus on muokatu ja valmis
+* versio 1.1 - 21.03.2017 - Joku - testitapaus on muokatu ja valmis
 * versio 1.0 - 20.03.2017 - Joku - testitapaus hyväksytty
 * versio 0.1 - 19.03.2017 - Katia - testitapaus luotu
 
 ### Testin kuvaus
 
-Tarkistaminen, että kirjautuminen sisään ei ole enemmän, kuin kaksi sekuntia.
+Tarkistaminen, että opiskelioille tulee viesti arviointista tai kommenteista.
 
 
 ### Testin tavoite
 
- Tavoite on, että yli 70% ihmistä pääsee sisään ale 2 sekuntia.
+ Tavoite on, että KAIKISTA kommesteista ja arviontista opiskelijat saavat viesteja samana päivänä.
 
 
 ### Linkit
