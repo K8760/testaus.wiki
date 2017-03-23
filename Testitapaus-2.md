@@ -22,36 +22,34 @@ Tarkistaminen, että opiskelioille tulee viesti arviointista tai kommenteista.
 
 ### Linkit
 
-  * [Vaatimus: ](https://github.com/K8760/testaus/wiki/Vaatimukset) Kirjaituminen sisään pitää olla ei pidempi, kuin 2 sekuntia   
+  * [Vaatimus: ](https://github.com/K8760/testaus/wiki/Vaatimukset)  Viesti opiskelijalle, kun hän sai uusi arvio tai kommentti 
   * [Käyttötapaukset](https://github.com/K8760/testaus/wiki/K%C3%A4ytt%C3%B6tapaukset)
   * [Ominaisuudet](https://github.com/K8760/testaus/wiki/Sovelluksen-ominaisuudet)
 
 ### Alkutilanne (Pre-state): 
 
-Otaan 10 ihmista, ketkä ovat eri verkoissa ja eri laiteilla.
+Otaan 10 ohaajaa ja yrittäjää, että he kirjoittavat kommenteja tai laitavat arviointia.
 
 ### Testiaskeleet (Test Steps)
-
-esim 1:
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
 | 1. Kirjaudu sisään | Kirjautuminen |
-| 2. Mittaa kirjaantumiseen kuluva aika | |
+| 2. Kirjoita kommenti tai laitaa arvio | Tallennu|
 | 3. Kirjaudu ulos palvelusta | Palvelusta uloskirjautuminen onnistuu |
+| 4. Opiskelijat tarkistavat sähköposteja | Viestit paikalla |
 
 ### Huomioitava testin aikana
 
- * *Huomioi:* ei mitää
+ * *Huomioi:* Viestit tulivat ale 5 minuttia
 
 ### Testin lopputilanne (End-State)
 
- - 9 ihmistä 10stä kirjautuivat sisään ale 2 sekuntia
+ - Kaikki opiskelijat saivat viesejä samana päivänä KAIKISTA kommenteista ja arvionteista.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 
-PASS Kirjaantumiseen kului aikaa =< 2 sekuntia
+PASS Viesti tuli sähköpostille =< 1 päivä
 
-FAIL Kirjaantumiseen kului aikaa  > 2 sekuntia
+FAIL Viesti tuli sähköpostille  > 1 päivä
