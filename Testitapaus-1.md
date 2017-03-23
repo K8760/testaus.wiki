@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TT1
 
   * Testitapauksen suunnittelija: Katia
   * Testitapauksen hyväksyjä: Joku
