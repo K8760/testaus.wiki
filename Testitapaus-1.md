@@ -22,7 +22,7 @@ Tarkistaminen, että kirjautuminen sisään ei ole enemmän, kuin kaksi sekuntia
 
 ### Linkit
 
-  * [Vaatimus: ](https://github.com/K8760/testaus/wiki/Vaatimukset) Kirjaituminen sisään pitää olla ei pidempi, kuin 2 sekuntia   
+  * [Vaatimus: ](https://github.com/K8760/testaus/wiki/Vaatimukset) kirjaituminen sisään pitää olla ei pidempi, kuin 2 sekuntia   
   * [Käyttötapaukset :](https://github.com/K8760/testaus/wiki/K%C3%A4ytt%C3%B6tapaukset) kaikille sidosryhmille
   * [Ominaisuudet](https://github.com/K8760/testaus/wiki/Sovelluksen-ominaisuudet)
 
