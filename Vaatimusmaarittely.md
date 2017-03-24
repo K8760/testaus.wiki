@@ -1,11 +1,16 @@
 ## Sisällysluettelo
 
+* Johdanto
+* Palvelu kuvaus
+* Asiakataria
+* Sidosryhmät
 * [Sidosryhmäkuva](https://github.com/K8760/testaus/wiki/Sidosryhm%C3%A4kartta)
 * [Asiakastpolku]()
 * [Yleiset käyttötapauket](https://github.com/K8760/testaus/wiki/K%C3%A4ytt%C3%B6tapaukset)
 * [Yleiset vaatimukset](https://github.com/K8760/testaus/wiki/Vaatimukset)
 * [Palvelu MockUp](https://www.fluidui.com/editor/live/preview/p_hlzGI9hk48Cmi5RN5Hv4vFPgNa0ULdzc.1487316716229)
 * [Tärkeimmät ominaisuudet](https://github.com/K8760/testaus/wiki/Sovelluksen-ominaisuudet)
+* Testitapaukset
 
 ## Johdatus
 
