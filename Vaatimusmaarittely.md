@@ -1,10 +1,19 @@
+## Sisällysluettelo
+
+* [Sidosryhmäkuva](https://github.com/K8760/testaus/wiki/Sidosryhm%C3%A4kartta)
+* [Asiakastpolku]()
+* [Yleiset käyttötapauket](https://github.com/K8760/testaus/wiki/K%C3%A4ytt%C3%B6tapaukset)
+* [Yleiset vaatimukset](https://github.com/K8760/testaus/wiki/Vaatimukset)
+* [Palvelu MockUp](https://www.fluidui.com/editor/live/preview/p_hlzGI9hk48Cmi5RN5Hv4vFPgNa0ULdzc.1487316716229)
+* [Tärkeimmät ominaisuudet](https://github.com/K8760/testaus/wiki/Sovelluksen-ominaisuudet)
+
 ## Johdatus
 
-Tehtävä on suunnittella sovelluksen, jossa on mahdollista käsitellä opinäytetöitä.
+Tehtävä on suunnittella sovelluksen, jossa on mahdollista käsitellä opinäytetöitä ja tehdä vaatimusmäärittely tähäm sovelluksen toimintaan.
 
 ## Palvelukuvaus
 
-Palvelussa on toiminta kolmelle sidosryhmälle: opiskelijalle, ohjaajalle ja tilaajalle. Opiskelija voi ladata, muokata ja poistaa työn, sekä nähdä arvion ja kommentit ohjaajasta ja tilaajasta. Ohjaaja voi tarkistaa ja arvioida työn. Tilaaja voi katsoa töitä ja komentoida niitä
+Palvelussa on toiminta kolmelle sidosryhmälle: opiskelijalle, ohjaajalle ja tilaajalle. Opiskelija voi ladata, muokata ja poistaa työn, sekä nähdä arvion ja kommentit ohjaajasta ja tilaajasta. Ohjaaja voi tarkistaa ja arvioida työn. Tilaaja voi katsoa töitä ja komentoida niitä.
 
 ## Asiakastarina
 
@@ -19,10 +28,10 @@ Matias Kettunen on opiskelija. Hän aloitti opiskella -> Sai lopputyöaiheen -> 
 
 ## Sidosryhmät
 
-- opiskelijat
-- ohjajaat
-- vastaajat
-- asiakkaat
+- opiskelijat: tekevät opinäytetöitä
+- ohjajaat: tarkistavat töitä
+- vastaajat: neuvoat ja auttavat tekemään töitä
+- asiakkaat: tilaavat töitä
 
 ## Sidosryhmäkartta
 
